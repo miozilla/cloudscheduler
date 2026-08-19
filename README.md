@@ -9,6 +9,10 @@ cloudscheduler : | Cloud Scheduler | Integration, Pub/Sub, Job, API, Cron, App E
 - Run a job.
 - Verify success.
 
+## Similar Skills Set
+- AWS : EventBridge Scheduler
+- Azure : Logic Apps (Recurrence trigger) / Azure Functions Timer
+
 
 ## Cloud Scheduler
 
