@@ -1,5 +1,5 @@
 # cloudscheduler ☁️🔩
-cloudscheduler : | Cloud Scheduler | Pub/Sub, Job, API, Cron, App Engine, Workload, Endpoint |
+cloudscheduler : | Cloud Scheduler | Integration, Pub/Sub, Job, API, Cron, App Engine, Workload, Endpoint |
 
 
 ## Objectives
